@@ -1,0 +1,28 @@
+package com.app;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import com.app.services.StudentService;
+
+public class Test {
+
+	public static void main(String[] args) throws InterruptedException {
+		ApplicationContext container=new ClassPathXmlApplicationContext("applicationContextConfig.xml");
+		
+		StudentService service=container.getBean("service",StudentService.class);
+		
+		System.out.println(service);
+		
+		Thread.sleep(3000);
+		
+		((ClassPathXmlApplicationContext)container).close();
+		
+		
+		
+		
+		
+
+	}
+
+}

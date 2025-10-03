@@ -1,0 +1,20 @@
+package com.app.bean;
+
+public class ExcelService {
+
+	private String filename;
+	private String mode;
+	public void setFilename(String filename) {
+		this.filename = filename;
+	}
+	public void setMode(String mode) {
+		this.mode = mode;
+	}
+	
+	@Override
+	public String toString() {
+		return "ExcelService [filename=" + filename + ", mode=" + mode + "]";
+	}
+	
+
+}

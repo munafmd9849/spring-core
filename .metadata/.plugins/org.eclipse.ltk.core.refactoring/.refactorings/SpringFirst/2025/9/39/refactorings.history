@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;SpringFirst/src/main/resources/applicationCotext.xml&apos; to &apos;applicationContext.xml&apos;" description="Rename resource &apos;applicationCotext.xml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/applicationCotext.xml" name="applicationContext.xml" stamp="1758714846845" updateReferences="true"/>
+</session>
