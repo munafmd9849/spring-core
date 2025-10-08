@@ -11,8 +11,13 @@ public class TestApp {
 		AnnotationConfigApplicationContext container=new AnnotationConfigApplicationContext(MyAppConfig.class);
 //		container.scan("com.app");
 //		container.refresh();
-		Student std=container.getBean(Student.class);
+		
+		Student std=container.getBean("std",Student.class);
 		System.out.println(std);
+		
+		String msg = container.getBeanDefinition("std").getResourceDescription();
+		System.out.println(msg);
+		
 		container.close();
 	}
 

@@ -12,17 +12,12 @@ public class Test {
 		
 		StudentService service=container.getBean("service",StudentService.class);
 		
+		
 		System.out.println(service);
 		
 		Thread.sleep(3000);
 		
 		container.close();
-		
-		
-		
-		
-		
-
 	}
 
 }

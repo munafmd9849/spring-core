@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="D:\spring-core\SpringPureJava1"/>
 			<item value="D:\Spring\SpringFirst"/>
 			<item value="D:\Spring\SpringFirst\src\main\java\com\app\TestApp.java"/>
 		</list>
@@ -51,6 +52,10 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="SpringTricky"/>
+			<item value="SpringTaskWebAPP"/>
+			<item value="SpringPureJavaProperties"/>
+			<item value="SpringPureJava1"/>
 			<item value="SpringAnnonationSupportJRS"/>
 			<item value="SpringLifeCycleAnnotaion"/>
 			<item value="SpringAppLifeCycle"/>

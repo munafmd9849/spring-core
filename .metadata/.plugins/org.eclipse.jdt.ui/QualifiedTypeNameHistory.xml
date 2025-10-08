@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<qualifiedTypeNameHistroy/>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.app.bean.Token"/>
+    <fullyQualifiedTypeName name="com.app.bean.DBConfig"/>
+    <fullyQualifiedTypeName name="com.app.service.Service"/>
+    <fullyQualifiedTypeName name="com.app.controller.Controller"/>
+</qualifiedTypeNameHistroy>

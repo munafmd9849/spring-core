@@ -1,10 +1,24 @@
-INDEX VERSION 1.134+D:\Spring\.metadata\.plugins\org.eclipse.jdt.core
-1968077521.index
-3444314546.index
-3803678933.index
+INDEX VERSION 1.134+D:\spring-core\.metadata\.plugins\org.eclipse.jdt.core
+3614737434.index
 531267976.index
-4273995513.index
 2403242464.index
-545705393.index
-1865797976.index
+1968077521.index
+991404058.index
+4273995513.index
+990094180.index
+3937497528.index
 2931236359.index
+3440891056.index
+3444314546.index
+1031889920.index
+4046475087.index
+2865479663.index
+401473525.index
+2054298439.index
+941749771.index
+35090022.index
+1865797976.index
+2960695386.index
+545705393.index
+2972433902.index
+3803678933.index

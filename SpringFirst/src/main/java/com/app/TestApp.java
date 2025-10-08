@@ -24,6 +24,8 @@ public class TestApp {
 		System.out.println(std1.getSname());
 		
 		
+		
+		
 		//3.close the container
 		((AbstractApplicationContext)container).close();
 		System.out.println("Closing the container....");
